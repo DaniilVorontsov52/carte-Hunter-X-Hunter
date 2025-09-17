@@ -1,0 +1,48 @@
+body {
+	background-color: black;
+	border: 10px;
+	padding: -10px;
+	border-radius: 8px;
+	width: max-content;
+	margin: auto;
+}
+
+h1 {
+	text-align: center;
+	background-color: beige;
+	width: max-content;
+}
+
+.h2 {
+	text-align: center;
+	margin: auto;
+	display: table;
+	background-color: beige;
+	width: max-content;
+}
+
+.h3 {
+	text-align: center;
+	margin-left: auto;
+	display: table;
+	background-color: beige;
+	width: max-content;
+}
+
+p {
+	background-color: beige;
+	width: max-content;
+	border: 8px;
+	padding: 8px;
+}
+
+img {
+	background-color: radial-gradient(circle at 100% #712626 #b65757);
+	border: 5px solid(beige);
+	padding: 5px;
+}
+
+.a1 {
+	display: flex;
+	flex-direction: row;
+}
